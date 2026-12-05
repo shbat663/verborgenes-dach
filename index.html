@@ -5,18 +5,34 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Verborgenes DACH</title>
 <style>
-  body{margin:0;font-family:Georgia,serif;background:#0b1424;color:#efe9dc;display:flex;min-height:100vh;align-items:center;justify-content:center;text-align:center;padding:2rem}
+  body{margin:0;font-family:Georgia,serif;background:#0b1424;color:#efe9dc;display:flex;flex-direction:column;min-height:100vh;align-items:center;justify-content:center;text-align:center;padding:2rem;box-sizing:border-box}
   h1{letter-spacing:.12em;font-size:clamp(2rem,6vw,3.5rem);margin:.2em 0}
-  p{color:#d6b26a;font-style:italic}
+  p.tag{color:#d6b26a;font-style:italic}
   a{color:#efe9dc}
   nav{margin-top:2rem;font-family:system-ui,sans-serif;font-size:.95rem}
+  .api{max-width:640px;margin:2.5rem auto 0;font-family:system-ui,sans-serif;font-size:.9rem;color:#c9c3b6;line-height:1.6;border-top:1px solid #2a3a55;padding-top:1.5rem}
+  .yt{display:inline-flex;align-items:center;gap:.5rem;font-weight:600;color:#fff}
 </style>
 </head>
 <body>
 <main>
   <h1>VERBORGENES DACH</h1>
-  <p>Geheimnisse · Legenden · Vergessene Geschichte aus Deutschland, Österreich und der Schweiz</p>
-  <nav><a href="https://www.youtube.com/@VerborgenesDACH">YouTube-Kanal</a> · <a href="datenschutz.html">Datenschutzerklärung</a></nav>
+  <p class="tag">Geheimnisse · Legenden · Vergessene Geschichte aus Deutschland, Österreich und der Schweiz</p>
+  <nav>
+    <a href="https://www.youtube.com/@VerborgenesDACH">YouTube-Kanal</a> ·
+    <a href="datenschutz.html">Datenschutzerklärung</a> ·
+    <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a>
+  </nav>
+  <section class="api">
+    <div class="yt">
+      Developed with YouTube
+    </div>
+    <p><strong>Doku Kanal Uploader</strong> ist das interne Veröffentlichungswerkzeug dieses Kanals. Es nutzt die
+    <strong>YouTube API Services</strong> (YouTube Data API v3), um ausschließlich eigene Dokumentationen, Vorschaubilder
+    und Untertitel auf den eigenen Kanal hochzuladen. Mit der Nutzung gelten die
+    <a href="https://www.youtube.com/t/terms">YouTube-Nutzungsbedingungen</a> und die
+    <a href="https://policies.google.com/privacy">Google-Datenschutzerklärung</a>.</p>
+  </section>
 </main>
 </body>
 </html>
